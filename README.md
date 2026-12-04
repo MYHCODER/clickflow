@@ -1,6 +1,10 @@
-# ClickFlow for macOS v1.0.1
+# ClickFlow
 
-A locally compiled, native SwiftUI auto-clicker with globally configurable keyboard shortcuts and a menu bar control.
+[![Source checks](https://github.com/MYHCODER/clickflow/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/MYHCODER/clickflow/actions/workflows/checks.yml) · [Releases](https://github.com/MYHCODER/clickflow/releases) · [MIT License](LICENSE)
+
+<img src="Assets/ClickFlow.png" alt="" width="88" align="right">
+
+A macOS auto-clicker with configurable global shortcuts, a menu bar control, and an emergency stop.
 
 ## Install
 
@@ -47,6 +51,12 @@ Use responsibly; some games and other applications prohibit automated input.
 
 Fixed a Swift compiler error in the Carbon hotkey callback: `GetEventParameter` expects an `Int` for its buffer size. The installer now builds a new app before replacing any existing installation, so a failed compile does not overwrite the previously installed app. Existing preferences are not removed.
 
-## Development and license
+## Checks
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). This project’s source and bundled assets are available under the [MIT License](LICENSE). No affiliation with Apple, Google, Microsoft, or other vendors is implied.
+GitHub Actions compiles the app without installing it. To verify the app interactively, grant Accessibility permission and check start, stop, and the emergency shortcut in a window where automated clicks are safe.
+
+## Contributing and license
+
+See the [contribution guide](CONTRIBUTING.md) for development and the [security policy](SECURITY.md) for private reporting.
+
+Created by [MYHCODER](https://github.com/MYHCODER). Source and bundled assets are available under the [MIT License](LICENSE).
